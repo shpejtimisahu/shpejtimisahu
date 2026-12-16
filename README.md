@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi, I'm Shpejtim 👋
 
-<!--
-**shpejtimisahu/shpejtimisahu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full-Stack Developer from Kosovo with a Bachelor's degree in Programming (AAB College, Prishtina).
+I build web applications with **Python / FastAPI** on the backend and **React + TypeScript** on the frontend, and I like making things work correctly under real conditions: transactions, concurrency, clean APIs and tests.
 
-Here are some ideas to get you started:
+📍 Open to junior developer roles in Germany
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+
+**[ShopTech](https://github.com/shpejtimisahu/ShopTech)**: a full-stack e-commerce shop with customer accounts, cart, checkout, order tracking and an admin dashboard.
+- FastAPI · SQLAlchemy · MySQL · JWT auth with roles
+- React · TypeScript · Vite · Tailwind CSS
+- Checkout that never oversells stock, even with many simultaneous buyers (atomic SQL updates, tested with parallel requests)
+- Content-based product recommendations (TF-IDF, scikit-learn)
+- Docker Compose setup and a pytest test suite
+
+### Tech stack
+
+**Backend:** Python, FastAPI, SQLAlchemy, REST APIs, JWT  
+**Frontend:** React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS  
+**Databases:** MySQL, SQLite  
+**Tools:** Git, GitHub, Docker, pytest, PyCharm
+
+### Languages
+
+Albanian (native) · English (B2) · German (B1)
+
+### Contact
+
+📧: sh.isahu12@gmail.com
