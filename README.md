@@ -1,4 +1,4 @@
-## Hi, I'm Shpejtim 👋
+## Hi, I'm Shpejtim 
 
 Junior Full-Stack Developer from Kosovo with a Bachelor's degree in Programming (AAB College, Prishtina).
 I build web applications with **Python / FastAPI** on the backend and **React + TypeScript** on the frontend, and I like making things work correctly under real conditions: transactions, concurrency, clean APIs and tests.
